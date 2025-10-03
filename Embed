@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ethanfaridcuevatuesta-cmd/EmersonHub-v2/main/EmersonHub.lua"))()
